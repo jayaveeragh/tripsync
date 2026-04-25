@@ -1,0 +1,7 @@
+{
+  "/api/itinerary/route": "app/api/itinerary/route.js",
+  "/page": "app/page.js",
+  "/create/page": "app/create/page.js",
+  "/trip/[id]/page": "app/trip/[id]/page.js",
+  "/trip/[id]/itinerary/page": "app/trip/[id]/itinerary/page.js"
+}
